@@ -133,7 +133,8 @@ if(!notes.has(a[0])){
   notes.set(a[0],saved)
  }catch{}
 }
-thought.value=notes.get(a[0])??journalDefaults[a[0]]??''
+thought.value=(notes.get(a[0])??journalDefaults[a[0]]??'').replace(/^(?:[ \t]*\r?\n)+/,'')
+thought.scrollTop=0
 thought.setAttribute('aria-label','My thoughts on '+a[0])
 q('.copy').scrollTop=0
 draw(q('article img'),d,true)
