@@ -1,7 +1,7 @@
 :root{--blue:#123fbf;--foreground:#111;--background:white;--orange:#ed7831}*{box-sizing:border-box}html:not(.embedded){display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}body{width:100%;max-width:1100px;margin:auto;padding:0 3vw;flex:none}h1,h2,h3{margin:0}button,input,label{cursor:pointer}button.btn{background:white;border:1px solid;font:18px monospace;padding:6px 14px}button.btn:hover{background:#123fbf;color:white}input{accent-color:#123fbf}svg{fill:currentColor}
 
 @font-face{font-family:"Gowun Dodum";font-weight:400;font-display:swap;src:url(GowunDodum.ttf) format("truetype")}
-#folio26 h2 span[lang="ko"]{font:400 .88em "Gowun Dodum",sans-serif;letter-spacing:-.025em;word-break:keep-all}
+#folio26 h2 span[lang="ko"]{font:400 1em "Gowun Dodum",sans-serif;letter-spacing:-.025em;word-break:keep-all}
 #folio26{--ink:color-mix(in srgb,var(--blue) 68%,var(--foreground));--rule:color-mix(in srgb,var(--blue) 19%,transparent);font:13px 'Courier New',monospace;color:var(--foreground);padding:16px 0;container-type:inline-size}
 #folio26 header,#folio26 footer,#folio26 .line{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 #folio26 h2{font:400 32px "Gowun Dodum","Apple SD Gothic Neo",sans-serif;letter-spacing:-1px}
@@ -18,12 +18,13 @@
 #folio26 .volume{background:none;padding:0;border:0;position:relative;flex:0 1 54px;min-width:0;transition:transform .16s}
 #folio26 .unknown .volume{width:clamp(32px,5.9cqw,56px)}
 #folio26 .volume:hover,#folio26 .volume:focus-visible{transform:translateY(-9px);z-index:2}
-#folio26 .volume[aria-pressed=true]:after{content:'▼';position:absolute;bottom:100%;left:50%;transform:translateX(-50%);color:var(--ink);font-size:11px}
+#folio26 .volume[aria-pressed=true]:after{content:"";position:absolute;bottom:calc(100% + 4px);left:50%;transform:translateX(-65%);width:12px;height:16px;pointer-events:none;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2022%22%20aria-hidden%3D%22true%22%20shape-rendering%3D%22crispEdges%22%3E%3Cg%20transform%3D%22translate%2816%200%29%20rotate%2890%29%22%3E%3Cpath%20fill%3D%22%2310172c%22%20d%3D%22M7%200h1v1h-1ZM8%200h1v1h-1ZM9%200h1v1h-1ZM10%200h1v1h-1ZM6%201h1v1h-1ZM11%201h1v1h-1ZM6%202h1v1h-1ZM9%202h1v1h-1ZM12%202h1v1h-1ZM6%203h1v1h-1ZM10%203h1v1h-1ZM11%203h1v1h-1ZM12%203h1v1h-1ZM13%203h1v1h-1ZM14%203h1v1h-1ZM15%203h1v1h-1ZM16%203h1v1h-1ZM17%203h1v1h-1ZM18%203h1v1h-1ZM19%203h1v1h-1ZM20%203h1v1h-1ZM21%203h1v1h-1ZM1%204h1v1h-1ZM2%204h1v1h-1ZM3%204h1v1h-1ZM4%204h1v1h-1ZM6%204h1v1h-1ZM21%204h1v1h-1ZM0%205h1v1h-1ZM5%205h1v1h-1ZM6%205h1v1h-1ZM21%205h1v1h-1ZM0%206h1v1h-1ZM5%206h1v1h-1ZM20%206h1v1h-1ZM0%207h1v1h-1ZM5%207h1v1h-1ZM13%207h1v1h-1ZM14%207h1v1h-1ZM15%207h1v1h-1ZM16%207h1v1h-1ZM17%207h1v1h-1ZM18%207h1v1h-1ZM0%208h1v1h-1ZM5%208h1v1h-1ZM18%208h1v1h-1ZM0%209h1v1h-1ZM5%209h1v1h-1ZM17%209h1v1h-1ZM0%2010h1v1h-1ZM5%2010h1v1h-1ZM12%2010h1v1h-1ZM13%2010h1v1h-1ZM14%2010h1v1h-1ZM15%2010h1v1h-1ZM16%2010h1v1h-1ZM17%2010h1v1h-1ZM0%2011h1v1h-1ZM5%2011h1v1h-1ZM17%2011h1v1h-1ZM0%2012h1v1h-1ZM5%2012h1v1h-1ZM6%2012h1v1h-1ZM16%2012h1v1h-1ZM1%2013h1v1h-1ZM2%2013h1v1h-1ZM3%2013h1v1h-1ZM4%2013h1v1h-1ZM7%2013h1v1h-1ZM12%2013h1v1h-1ZM13%2013h1v1h-1ZM14%2013h1v1h-1ZM15%2013h1v1h-1ZM8%2014h1v1h-1ZM14%2014h1v1h-1ZM9%2015h1v1h-1ZM10%2015h1v1h-1ZM11%2015h1v1h-1ZM12%2015h1v1h-1ZM13%2015h1v1h-1Z%22/%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M7%201h1v1h-1ZM8%201h1v1h-1ZM9%201h1v1h-1ZM10%201h1v1h-1ZM7%202h1v1h-1ZM8%202h1v1h-1ZM10%202h1v1h-1ZM11%202h1v1h-1ZM7%203h1v1h-1ZM8%203h1v1h-1ZM9%203h1v1h-1ZM7%204h1v1h-1ZM8%204h1v1h-1ZM9%204h1v1h-1ZM10%204h1v1h-1ZM11%204h1v1h-1ZM12%204h1v1h-1ZM13%204h1v1h-1ZM14%204h1v1h-1ZM15%204h1v1h-1ZM16%204h1v1h-1ZM17%204h1v1h-1ZM18%204h1v1h-1ZM19%204h1v1h-1ZM20%204h1v1h-1ZM1%205h1v1h-1ZM2%205h1v1h-1ZM3%205h1v1h-1ZM4%205h1v1h-1ZM7%205h1v1h-1ZM8%205h1v1h-1ZM9%205h1v1h-1ZM10%205h1v1h-1ZM11%205h1v1h-1ZM12%205h1v1h-1ZM13%205h1v1h-1ZM14%205h1v1h-1ZM15%205h1v1h-1ZM16%205h1v1h-1ZM17%205h1v1h-1ZM18%205h1v1h-1ZM19%205h1v1h-1ZM20%205h1v1h-1ZM1%206h1v1h-1ZM2%206h1v1h-1ZM3%206h1v1h-1ZM4%206h1v1h-1ZM6%206h1v1h-1ZM7%206h1v1h-1ZM8%206h1v1h-1ZM9%206h1v1h-1ZM10%206h1v1h-1ZM11%206h1v1h-1ZM12%206h1v1h-1ZM13%206h1v1h-1ZM14%206h1v1h-1ZM15%206h1v1h-1ZM1%207h1v1h-1ZM2%207h1v1h-1ZM3%207h1v1h-1ZM4%207h1v1h-1ZM6%207h1v1h-1ZM7%207h1v1h-1ZM8%207h1v1h-1ZM9%207h1v1h-1ZM10%207h1v1h-1ZM11%207h1v1h-1ZM12%207h1v1h-1ZM1%208h1v1h-1ZM2%208h1v1h-1ZM3%208h1v1h-1ZM4%208h1v1h-1ZM6%208h1v1h-1ZM7%208h1v1h-1ZM8%208h1v1h-1ZM9%208h1v1h-1ZM10%208h1v1h-1ZM11%208h1v1h-1ZM12%208h1v1h-1ZM13%208h1v1h-1ZM14%208h1v1h-1ZM15%208h1v1h-1ZM16%208h1v1h-1ZM17%208h1v1h-1ZM1%209h1v1h-1ZM2%209h1v1h-1ZM3%209h1v1h-1ZM4%209h1v1h-1ZM6%209h1v1h-1ZM7%209h1v1h-1ZM8%209h1v1h-1ZM9%209h1v1h-1ZM10%209h1v1h-1ZM11%209h1v1h-1ZM12%209h1v1h-1ZM13%209h1v1h-1ZM1%2010h1v1h-1ZM2%2010h1v1h-1ZM3%2010h1v1h-1ZM4%2010h1v1h-1ZM6%2010h1v1h-1ZM7%2010h1v1h-1ZM8%2010h1v1h-1ZM9%2010h1v1h-1ZM10%2010h1v1h-1ZM11%2010h1v1h-1ZM1%2011h1v1h-1ZM4%2011h1v1h-1ZM6%2011h1v1h-1ZM7%2011h1v1h-1ZM8%2011h1v1h-1ZM9%2011h1v1h-1ZM10%2011h1v1h-1ZM11%2011h1v1h-1ZM12%2011h1v1h-1ZM13%2011h1v1h-1ZM14%2011h1v1h-1ZM15%2011h1v1h-1ZM16%2011h1v1h-1ZM7%2012h1v1h-1ZM8%2012h1v1h-1ZM9%2012h1v1h-1ZM10%2012h1v1h-1ZM11%2012h1v1h-1ZM12%2012h1v1h-1ZM13%2012h1v1h-1ZM8%2013h1v1h-1ZM9%2013h1v1h-1ZM10%2013h1v1h-1ZM11%2013h1v1h-1Z%22/%3E%3Cpath%20fill%3D%22%23b8c5e1%22%20d%3D%22M16%206h1v1h-1ZM17%206h1v1h-1ZM18%206h1v1h-1ZM19%206h1v1h-1ZM14%209h1v1h-1ZM15%209h1v1h-1ZM16%209h1v1h-1ZM2%2011h1v1h-1ZM3%2011h1v1h-1ZM1%2012h1v1h-1ZM2%2012h1v1h-1ZM3%2012h1v1h-1ZM4%2012h1v1h-1ZM14%2012h1v1h-1ZM15%2012h1v1h-1ZM9%2014h1v1h-1ZM10%2014h1v1h-1ZM11%2014h1v1h-1ZM12%2014h1v1h-1ZM13%2014h1v1h-1Z%22/%3E%3C/g%3E%3C/svg%3E")}
+#folio26 .volume[aria-pressed=true]:is(:hover,:focus-visible){transform:none}
 #folio26 img{display:block;width:100%}
 #folio26 .volume img{height:80px}
 #folio26 .volume.book{flex-basis:58px}
 #folio26 .volume.tv{flex-basis:40px}
-#folio26 .volume.tv img{height:63px}
+
 #folio26 .key{display:inline-block;width:10px;height:15px;vertical-align:middle;background:var(--ink)}
 #folio26 .filmkey{background:repeating-linear-gradient(var(--foreground) 0 3px,transparent 3px 5px);border-inline:3px solid var(--foreground)}
 #folio26 .tvkey{background:var(--orange);height:10px}
@@ -218,30 +219,17 @@ html.embedded body{margin:0 auto;padding:12px 1vw}
 #folio26 .work-modal footer{position:absolute;inset:auto 8px 2px;pointer-events:auto}
 #folio26 .work-modal footer button.btn{height:44px}
 #folio26 header{display:grid;grid-template-columns:1fr auto;align-items:center}
-#folio26 .years button{border:0;background:white;color:#111;padding:0}
-#folio26 .years{display:flex;border:1px solid #111}
-#folio26 .years button{font-size:15px;padding:5px 12px}
-#folio26 .years button[aria-pressed=true]{background:var(--ink);color:white}
 #folio26 .rack{grid-auto-rows:150px}
-#folio26.archive .items{flex-wrap:wrap;gap:12px 3px;align-content:end;justify-content:flex-start;margin-block:auto 0}
-#folio26.archive .volume{flex:1 0 calc((100% - 12px)/5);max-width:54px}
-#folio26.archive .volume img{object-fit:cover;height:80px}
-#folio26.archive .volume:where(:hover,:focus-visible) img{object-fit:contain}
 #folio26 .line>span{line-height:24px}
-#folio26.archive .items:has(> :nth-child(6)){row-gap:9px}
-#folio26.archive .items:has(> :nth-child(6)) .volume img{height:44px}
-@container(max-width:670px){#folio26 .rack{min-height:0;grid-auto-rows:142px}#folio26.archive .items:has(> :nth-child(6)) .volume img{height:40px}}
+@container(max-width:670px){#folio26 .rack{min-height:0;grid-auto-rows:142px}}
 @container(max-width:345px){#folio26 .line>span{min-height:48px}}
 @container(max-width:850px){
  #folio26 header{grid-template-columns:1fr;row-gap:10px;padding-bottom:0}
- #folio26 .years{grid-column:1/-1;justify-self:start}
  #folio26 .rack{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @container(max-width:540px){
  #folio26 .rack{grid-template-columns:repeat(2,minmax(0,1fr))}
- #folio26.archive .volume img{height:clamp(60px,20cqw,80px)}
  #folio26 header h2{font-size:clamp(17px,5.5cqw,24px)}
  #folio26 header h2 span[lang=ko]{display:block}
 }
 @container(max-width:540px){#folio26 .divider{display:none}}
-#folio26.archive .items:has(> :nth-child(6)) .volume{flex-grow:0}
